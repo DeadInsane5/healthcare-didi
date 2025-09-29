@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diet Questionnaire</title>
+  <link rel="stylesheet" href="depression-que.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left info panel -->
+    <div class="left">
+      <img src="images/depression-removebg-preview.png" alt="Diet Illustration" class="illustration">
+      <h2>Answer the question</h2>
+      <ul>
+        <li>Your answers will help us understand your lifestyle, habits, and diet knowledge.</li>
+        <li>Based on your answers, you’ll get personalized tips and solutions.</li>
+        <li>There are no right or wrong answers – just be honest.</li>
+        <li>Take your time and answer every question.</li>
+      </ul>
+    </div>
+<a href="home.html"><img src="images/back-btn.png" class="back-btn"></a>
+    <!-- Right question panel -->
+    <div class="right">
+      <form id="dietForm">
+        <!-- Question 1 -->
+        <div class="question">
+          <p>1) How often do you feel sad, empty, or hopeless?</p>
+          <div class="options">
+            <label><input type="radio" name="meals" value="2"> Never</label>
+            <label><input type="radio" name="meals" value="3"> Occasionally</label>
+            <label><input type="radio" name="meals" value="4"> Most of the time</label>
+            <label><input type="radio" name="meals" value="5+"> Alomst always</label>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+          <p>2) How is your energy level throughout the day?</p>
+          <div class="options">
+            <label><input type="radio" name="fruits" value="Rarely"> High and consistent</label>
+            <label><input type="radio" name="fruits" value="2-3 times"> Modrate</label>
+            <label><input type="radio" name="fruits" value="4-6 times"> Low</label>
+            <label><input type="radio" name="fruits" value="Daily"> very low</label>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+          <p>3) How many glasses of water do you drink per day?</p>
+          <div class="options">
+            <label><input type="radio" name="water" value="Less than 4"> Less than 4</label>
+            <label><input type="radio" name="water" value="4-6"> 4–6</label>
+            <label><input type="radio" name="water" value="7-8"> 7–8</label>
+            <label><input type="radio" name="water" value="9+"> 9+</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="depression-que.js"></script>
+</body>
+</html>
