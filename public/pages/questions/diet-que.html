@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diet Questionnaire</title>
+  <link rel="stylesheet" href="que.css">
+  <script defer src="/js/formHandler.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <!-- Left info panel -->
+    <div class="left">
+      <img src="/images/die-removebg-preview.png" alt="Diet Illustration" class="illustration">
+      <h2>Answer the questions</h2>
+      <ul>
+        <li>Your answers will help us understand your lifestyle, habits, and diet knowledge.</li>
+        <li>Based on your answers, you’ll get personalized tips and solutions.</li>
+        <li>There are no right or wrong answers – just be honest.</li>
+        <li>Take your time and answer every question.</li>
+      </ul>
+    </div>
+
+    <!-- Back button -->
+    <a href="/pages/home/home.html"><img src="/images/back-btn.png" class="back-btn"></a>
+
+    <!-- Right question panel -->
+    <div class="right">
+      <form id="dietForm" data-form-type="diet">
+        <!-- Question 1 -->
+        <div class="question">
+          <p>1) How many meals do you usually eat in a day?</p>
+          <div class="options">
+            <label><input type="radio" name="meals" value="2"> 2</label>
+            <label><input type="radio" name="meals" value="3"> 3</label>
+            <label><input type="radio" name="meals" value="4"> 4</label>
+            <label><input type="radio" name="meals" value="5+"> 5+</label>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+          <p>2) How often do you eat fruits in a week?</p>
+          <div class="options">
+            <label><input type="radio" name="fruits" value="Rarely"> Rarely</label>
+            <label><input type="radio" name="fruits" value="2-3 times"> 2–3 times</label>
+            <label><input type="radio" name="fruits" value="4-6 times"> 4–6 times</label>
+            <label><input type="radio" name="fruits" value="Daily"> Daily</label>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+          <p>3) How many glasses of water do you drink per day?</p>
+          <div class="options">
+            <label><input type="radio" name="water" value="Less than 4"> Less than 4</label>
+            <label><input type="radio" name="water" value="4-6"> 4–6</label>
+            <label><input type="radio" name="water" value="7-8"> 7–8</label>
+            <label><input type="radio" name="water" value="9+"> 9+</label>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
+
