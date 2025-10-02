@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Diet Questionnaire</title>
   <link rel="stylesheet" href="que.css">
+  <script defer src="/js/formHandler.js"></script>
 </head>
 
 <body>
@@ -13,7 +14,7 @@
     <!-- Left info panel -->
     <div class="left">
       <img src="/images/die-removebg-preview.png" alt="Diet Illustration" class="illustration">
-      <h2>Answer the question</h2>
+      <h2>Answer the questions</h2>
       <ul>
         <li>Your answers will help us understand your lifestyle, habits, and diet knowledge.</li>
         <li>Based on your answers, you’ll get personalized tips and solutions.</li>
@@ -21,10 +22,13 @@
         <li>Take your time and answer every question.</li>
       </ul>
     </div>
+
+    <!-- Back button -->
     <a href="/pages/home/home.html"><img src="/images/back-btn.png" class="back-btn"></a>
+
     <!-- Right question panel -->
     <div class="right">
-      <form id="dietForm">
+      <form id="dietForm" data-form-type="diet">
         <!-- Question 1 -->
         <div class="question">
           <p>1) How many meals do you usually eat in a day?</p>
@@ -58,16 +62,11 @@
           </div>
         </div>
 
-        <form action="/pages/solutions/solution_diet.html" method="get">
-          <button onclick="window.location.href = 'http:\/\/localhost:8080\/pages\/solutions\/solution.html'" type="submit" class="btn">
-            <a href="/pages/solutions/solution_diet.html" style="text-decoration: none; color: white;">Submit</a>
-          </button>
-        </form>
+        <!-- Submit -->
+        <button type="submit" class="btn">Submit</button>
       </form>
     </div>
   </div>
-
-  <script src="diet-que.js"></script>
 </body>
-
 </html>
+
