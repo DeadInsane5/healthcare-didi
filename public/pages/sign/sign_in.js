@@ -13,7 +13,7 @@ document.getElementById("signinForm").addEventListener("submit", function(e) {
   if (email === "test@example.com" && password === "123456") {
     alert("Login successful! Welcome back.");
     // Redirect example:
-    // window.location.href = "dashboard.html";
+    window.location.href = "/public/pages/home/home.html";
   } else {
     alert("Invalid email or password. Try again.");
   }
